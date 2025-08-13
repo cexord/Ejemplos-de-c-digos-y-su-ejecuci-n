@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cesar Dao</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Cesar Dao</a>
+        </div>
+    </nav>
+
+    <div class="search-bar-container">
+        <input type="text" id="search-input" class="form-control-dark" placeholder="Buscar opción (Bucle, Calculadora, etc.)...">
+    </div>
+
+    <div class="container main-content">
+        <h2 class="section-header">Ejemplos de códigos y su ejecución</h2>
+        <div class="row justify-content-center" id="option-buttons-container">
+            </div>
+
+        <div class="view-all-button-container">
+            <button class="btn btn-view-all" onclick="showComparisonTable()">
+                <i class="fas fa-table me-2"></i> Ver Todas las Opciones
+            </button>
+        </div>
+
+        <div id="code-execution-section" class="code-display-section">
+            <h2 class="section-header" id="code-section-title"></h2>
+            <div id="code-content">
+                </div>
+            <div class="execution-container">
+                <div class="form-check d-inline-flex align-items-center">
+                    <input class="form-check-input" type="checkbox" id="enableNewWindowExecution">
+                    <label class="form-check-label" for="enableNewWindowExecution">
+                        Habilitar visualización en nueva ventana
+                    </label>
+                </div>
+                <button class="btn btn-execute-new-window" id="executeSingleCodeBtn" disabled onclick="handleNewWindowExecution()">
+                    <i class="fas fa-external-link-alt me-2"></i> Ver resultado en nueva ventana (simulado)
+                </button>
+            </div>
+            <div class="text-center mt-4">
+                <button class="btn btn-custom" onclick="hideCodeExecutionSection()">
+                    <i class="fas fa-times-circle me-2"></i> Cerrar
+                </button>
+            </div>
+        </div>
+
+        <div id="comparison-table-section" class="comparison-table-section">
+            <h2 class="section-header">Cuadro Comparativo</h2>
+            <div class="table-responsive">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Categoría</th>
+                            <th>Lenguaje</th>
+                            <th>Código</th>
+                            <th>Ejecución / Salida Simulada</th>
+                        </tr>
+                    </thead>
+                    <tbody id="comparison-table-body">
+                        </tbody>
+                </table>
+            </div>
+            <div class="execution-container">
+                <div class="form-check d-inline-flex align-items-center">
+                    <input class="form-check-input" type="checkbox" id="enableAllNewWindowExecution">
+                    <label class="form-check-label" for="enableAllNewWindowExecution">
+                        Habilitar visualización de todos los resultados en nuevas ventanas
+                    </label>
+                </div>
+                <button class="btn btn-execute-new-window" id="executeAllCodeBtn" disabled onclick="handleAllNewWindowExecution()">
+                    <i class="fas fa-external-link-alt me-2"></i> Ver todos los resultados en nuevas ventanas (simulado)
+                </button>
+            </div>
+            <div class="text-center mt-4">
+                <button class="btn btn-custom" onclick="hideComparisonTable()">
+                    <i class="fas fa-times-circle me-2"></i> Cerrar Cuadro
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+ </body>
+ <script src="script.js"></script>
+</html>
